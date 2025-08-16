@@ -1,0 +1,16 @@
+.login-container {
+  width: 300px;
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, button {
+  padding: 8px;
+  font-size: 14px;
+}
+/* Pour centrer et ajuster la carte */
+.login-container {
+  height: 100vh;
+}

@@ -1,0 +1,43 @@
+<div class="d-flex vh-100">
+  <!-- Sidebar -->
+  <nav class="p-3" style="width: 250px; background-color: #f8f8f8;">
+    <h4>Menu</h4>
+  <ul class="nav flex-column">
+    <li class="nav-item">
+      <button class="btn btn-link text-dark text-start" (click)="selectPage('cadeaux')">Déclaration Cadeaux</button>
+    </li>
+    <li class="nav-item">
+      <button class="btn btn-link text-dark text-start" (click)="selectPage('conseil')">Demande Conseils</button>
+    </li>
+    <li class="nav-item">
+      <button class="btn btn-link text-dark text-start" (click)="selectPage('signalement')">Signalements</button>
+    </li>
+  </ul>
+</nav>
+<!-- Main content -->
+  <div class="flex-grow-1">
+    <!-- Header -->
+    <header class="d-flex justify-content-end align-items-center p-3 bg-light border-bottom gap-2">
+      <span>Connecté en tant : {{ username }}</span>
+  <button class="btn btn-danger btn-sm" (click)="logout()">Déconnexion</button>
+    </header>
+
+    <!-- Content -->
+    <main class="p-3">
+      <div [ngSwitch]="selectedPage">
+        <div *ngSwitchCase="'cadeaux'">
+          <h2>Déclaration Cadeaux</h2>
+          <p>Contenu de la page Cadeaux...</p>
+        </div>
+        <div *ngSwitchCase="'conseil'">
+          <h2>Demande Conseils</h2>
+          <p>Contenu de la page Conseils...</p>
+        </div>
+        <div *ngSwitchCase="'signalement'">
+          <h2>Signalements</h2>
+          <p>Contenu de la page Signalements...</p>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
